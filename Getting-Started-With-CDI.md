@@ -40,3 +40,7 @@ Let's examine these dependencies:
 - **microbule-config-env**: a ConfigurationProvider which uses environment variables.
 
 Once you have these dependencies defined, Microbule will automatically start up once the CDI "application" scope initializes.
+
+# JAX-RS Service Discovery
+
+Once Microbule starts, it will automatically create a CXF server for any @Path-annotated bean in the current CDI container.
