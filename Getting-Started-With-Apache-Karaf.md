@@ -7,7 +7,7 @@ feature:install microbule
 
 # JAX-RS Service Discovery
 
-Microbule uses the OSGi [Whiteboard Pattern](http://enroute.osgi.org/doc/218-patterns.html) to discover JAX-RS services at runtime.  In order to register a JAX-RS service with Microbule, you simply have to expose them as OSGi service with the "microbule.server" property (any value will do):
+Microbule uses the OSGi [Whiteboard Pattern](http://enroute.osgi.org/doc/218-patterns.html) to discover JAX-RS services at runtime.  In order to register a JAX-RS service with Microbule, you simply have to expose them as OSGi service with the "microbule.server" property (any value will do).  If you use a simple OSGi bundle activator:
 
 ```java
 public class HelloActivator implements BundleActivator {
